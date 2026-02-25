@@ -1,0 +1,32 @@
+export const COLORS = {
+    primary: '#f39112',
+    primaryLight: 'rgba(243, 145, 18, 0.1)',
+    primaryBorder: 'rgba(243, 145, 18, 0.2)',
+    backgroundLight: '#f8f7f5',
+    backgroundDark: '#221a10',
+    white: '#FFFFFF',
+    black: '#000000',
+    slate100: '#f1f5f9',
+    slate200: '#e2e8f0',
+    slate400: '#94a3b8',
+    slate500: '#64748b',
+    slate700: '#334155',
+    slate800: '#1e293b',
+    slate900: '#0f172a',
+    rose500: '#f43f5e',
+};
+
+export const SIZES = {
+    xs: 10,
+    sm: 12,
+    md: 14,
+    base: 16,
+    lg: 18,
+    xl: 20,
+    xxl: 24,
+    xxxl: 30,
+    padding: 24,
+    radius: 16,
+    radiusLg: 32,
+    cardGap: 12,
+};
